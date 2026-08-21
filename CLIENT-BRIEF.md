@@ -240,5 +240,5 @@ ideally serve everything as WebP. Other `.jpeg` files in `imges/` are real JPEGs
 2. **Positioning:** "a PhD physicist who teaches in Athens." The CV belongs to a 2020
    "Berlin / career-transition to Data Science" phase — Data Science goes in as a
    **differentiator / depth signal**, not a service to sell.
-3. **Bilingual:** every section needs EL + EN. The Greek copy in section 6 is the source of
+3. **Bilingual:** Every section needs EL + EN. The Greek copy in section 6 is the source of
    truth and must not be translated/altered; render the rest in the same tone.
