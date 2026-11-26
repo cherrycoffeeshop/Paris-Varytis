@@ -7,6 +7,32 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
+    <!-- Event snippet for Κλικ για κλήση conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18550217802/DwtZCJvyicAdEMq4t41F',
+      'value': 1.0,
+      'currency': 'EUR',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+    <script>
+document.addEventListener('click', function(e) {
+  const link = e.target.closest('a[href^="tel:"]');
+  if (link) {
+    gtag_report_conversion();
+  }
+});
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Πάρης Βαρύτης — Διδάκτωρ Θεωρητικής Φυσικής. Ιδιαίτερα μαθήματα Φυσικής & Μαθηματικών για Λύκειο, Πανελλαδικές και φοιτητές, online & δια ζώσης. Paris Varytis, PhD in Theoretical Physics.">
