@@ -30,6 +30,10 @@ function gtag_report_conversion(url) {
 document.addEventListener('click', function(e) {
   const link = e.target.closest('a[href^="tel:"]');
   if (link) {
+    e.preventDefault();
+    setTimeout(function() {
+      window.location.href = link.href;
+    }, 1000);
     gtag_report_conversion();
   }
 });
